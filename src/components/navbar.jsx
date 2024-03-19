@@ -89,11 +89,11 @@ const Navbar = () => {
         </Link>
       </div>
       {/* SOCIAL */}
-      <div className="hidden md:flex gap-4 w-1/3">
-        <Link id="www.google.com">
+      <div className="hidden md:flex gap-4 w-1/3 ls justify-end">
+        <Link href="https://github.com/shivam0612" target="_blank" rel="noopener noreferrer">
           <Image src="/github.png" alt="" width={24} height={24} />
         </Link>
-        <Link href="/">
+        <Link href="https://linkedin.com/in/shivampatel6/" target="_blank" rel="noopener noreferrer">
           <Image src="/linkedin.png" alt="" width={24} height={24} />
         </Link>
       </div>
