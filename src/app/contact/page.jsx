@@ -9,7 +9,7 @@ const ContactPage = () => {
   const text = "Say Hello";
 
   const form = useRef();
-
+  console.log(process.env.NEXT_PUBLIC_SERVICE_ID);
   const sendEmail = (e) => {
     e.preventDefault();
     setError(false);
@@ -26,6 +26,25 @@ const ContactPage = () => {
         () => {
           setSuccess(true);
           form.current.reset();
+
+          const user_email = form.current.user_email.value; // Assuming 'user_email' is the name attribute of the email input field
+          const template_params = {
+            user_email: user_email,
+          };
+
+          emailjs
+            .send(
+              process.env.NEXT_PUBLIC_SERVICE_ID,
+              process.env.NEXT_PUBLIC_AUTO_REPLY_KEY, // Use your auto-reply template ID here
+              template_params,
+              process.env.NEXT_PUBLIC_PUBLIC_KEY
+            )
+            .then(() => {
+              console.log("Auto-reply email sent successfully!");
+            })
+            .catch((error) => {
+              console.error("Error sending auto-reply email:", error);
+            });
         },
         () => {
           setError(true);
@@ -65,21 +84,21 @@ const ContactPage = () => {
         <form
           onSubmit={sendEmail}
           ref={form}
-          className=" lg:h-full lg:w-1/9 bg-red-50 rounded-xl text-xl flex flex-col gap-4 justify-center p-24"
+          className=" lg:h-full lg:w-1/9 bg-red-50 rounded-xl text-xl flex flex-col gap-2 justify-center p-20"
         >
           <span>Dear Shivam Patel,</span>
           <textarea
-            rows={6}
+            rows={5}
             className="rounded bg-transparent border-b-2 border-b-black outline-none resize-none"
             name="user_message"
           />
-          <span>My mail address is:</span>
+          <span className="mt-4">My mail address is:</span>
           <input
             name="user_email"
-            type="text"
+            type="email"
             className="rounded bg-transparent border-b-2 border-b-black outline-none"
           />
-          <button className="bg-purple-200 rounded font-semibold text-gray-600 p-4 hover:bg-gradient-to-tr">
+          <button className="bg-purple-200 rounded font-semibold text-gray-600 p-4 hover:bg-gradient-to-tr mt-3 shadow xl:mt-9">
             Send
           </button>
           {success && (
