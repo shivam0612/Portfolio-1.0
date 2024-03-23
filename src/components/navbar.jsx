@@ -84,7 +84,7 @@ const Navbar = () => {
         >
           <span className="text-white mr-1 pl-1 pr-1">Shivam</span>
           <span className="w-12 h-8 rounded bg-white text-black flex items-center justify-center pl-1 pr-1">
-            .Patel
+            Patel
           </span>
         </Link>
       </div>
