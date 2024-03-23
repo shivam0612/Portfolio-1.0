@@ -36,17 +36,18 @@ const AboutPage = () => {
               width={112}
               height={112}
               className="w-28 h-28 rounded-full object-cover shadow-red shadow-2xl transform hover:shadow-none hover:scale-110 transition duration-500"
-              /> */}
-<Image
-  src="/me.png"
-  alt=""
-  width={112}
-  height={112}
-  className="w-28 h-28 rounded-full object-cover shadow-2xl hover:shadow-none hover:scale-110 transition duration-500"
-  style={{
-    boxShadow: "0 4px 6px -1px rgba(0, 0, 0, 1.8), 0 2px 4px -1px rgba(0, 0, 0, 2.8)"
-  }}
-/>
+  /> */}
+            <Image
+              src="/Me.png"
+              alt=""
+              width={112}
+              height={112}
+              className="w-28 h-28 rounded-full object-cover shadow-2xl hover:shadow-none hover:scale-110 transition duration-500"
+              style={{
+                boxShadow:
+                  "0 4px 6px -1px rgba(0, 0, 0, 1.8), 0 2px 4px -1px rgba(0, 0, 0, 2.8)",
+              }}
+            />
 
             {/* BIOGRAPHY TITLE */}
             <h1 className="font-bold text-2xl">BIOGRAPHY</h1>
@@ -300,7 +301,10 @@ const AboutPage = () => {
                     May 2023 - August 2023
                   </div>
                   {/* JOB COMPANY */}
-                  <div style={{backgroundColor:"#eaf3ff93"}} className="header shadow p-1 rounded bg-white text-sm font-semibold w-fit">
+                  <div
+                    style={{ backgroundColor: "#eaf3ff93" }}
+                    className="header shadow p-1 rounded bg-white text-sm font-semibold w-fit"
+                  >
                     Lambton College{" "}
                   </div>
                 </div>
@@ -344,7 +348,10 @@ const AboutPage = () => {
                     July 2020 - November 2021{" "}
                   </div>
                   {/* JOB COMPANY */}
-                  <div style={{backgroundColor:"#eaf3ff93"}} className="header shadow p-1 rounded bg-white text-sm font-semibold w-fit">
+                  <div
+                    style={{ backgroundColor: "#eaf3ff93" }}
+                    className="header shadow p-1 rounded bg-white text-sm font-semibold w-fit"
+                  >
                     Digital Web Weaver
                   </div>
                 </div>
@@ -355,7 +362,7 @@ const AboutPage = () => {
                 {/* LEFT */}
                 <div className="w-1/2 ">
                   {/* JOB TITLE */}
-                  <div   className="bg-white p-3  font-semibold rounded-b-lg rounded-s-lg header shadow">
+                  <div className="bg-white p-3  font-semibold rounded-b-lg rounded-s-lg header shadow">
                     Web development Intern{" "}
                   </div>
                   {/* JOB DESC */}
@@ -368,7 +375,10 @@ const AboutPage = () => {
                     March 2021 - August 2021{" "}
                   </div>
                   {/* JOB COMPANY */}
-                  <div style={{backgroundColor:"#eaf3ff93"}} className="header shadow p-1 rounded bg-white text-sm font-semibold w-fit">
+                  <div
+                    style={{ backgroundColor: "#eaf3ff93" }}
+                    className="header shadow p-1 rounded bg-white text-sm font-semibold w-fit"
+                  >
                     Verzeo Edutech
                   </div>
                 </div>
@@ -412,7 +422,10 @@ const AboutPage = () => {
                     October 2020 - December 2020{" "}
                   </div>
                   {/* JOB COMPANY */}
-                  <div style={{backgroundColor:"#eaf3ff93"}} className="header shadow p-1 rounded bg-white text-sm font-semibold w-fit">
+                  <div
+                    style={{ backgroundColor: "#eaf3ff93" }}
+                    className="header shadow p-1 rounded bg-white text-sm font-semibold w-fit"
+                  >
                     Verzeo Edutech
                   </div>
                 </div>
