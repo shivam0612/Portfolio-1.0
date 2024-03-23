@@ -1,8 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import { useRef, useState } from "react";
-import emailjs from 'emailjs-com';
-emailjs.init('Kfig_2y7YCLLkhLeU');
+import emailjs from "@emailjs/browser";
 
 const ContactPage = () => {
   const [success, setSuccess] = useState(false);
@@ -90,7 +89,7 @@ const ContactPage = () => {
           <span>Dear Shivam Patel,</span>
           <textarea
             rows={5}
-            className="rounded bg-transparent border-b-2 border-b-black outline-none resize-none"
+            className="rounded bg-transparent  border-b-2 border-b-black outline-none resize-none"
             name="user_message"
           />
           <span className="mt-4">My mail address is:</span>
