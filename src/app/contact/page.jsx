@@ -1,7 +1,8 @@
 "use client";
 import { motion } from "framer-motion";
 import { useRef, useState } from "react";
-import emailjs from "@emailjs/browser";
+import emailjs from 'emailjs-com';
+emailjs.init('Kfig_2y7YCLLkhLeU');
 
 const ContactPage = () => {
   const [success, setSuccess] = useState(false);
