@@ -9,7 +9,6 @@ const ContactPage = () => {
   const text = "Say Hello";
 
   const form = useRef();
-  console.log(process.env.NEXT_PUBLIC_SERVICE_ID);
   const sendEmail = (e) => {
     e.preventDefault();
     setError(false);

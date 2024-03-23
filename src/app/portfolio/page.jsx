@@ -3,6 +3,8 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import { useRef } from "react";
+import { useRouter } from 'next/navigation';
+
 
 const items = [
   {
@@ -97,6 +99,10 @@ const items = [
 
 const PortfolioPage = () => {
   const ref = useRef();
+  const router = useRouter();
+  const handleClick = () => {
+    router.push('/contact');
+  };
 
   const { scrollYProgress } = useScroll({ target: ref });
   const x = useTransform(scrollYProgress, [0, 1], ["0%", "-92%"]);
@@ -177,11 +183,9 @@ const PortfolioPage = () => {
               </textPath>
             </text>
           </motion.svg>
-          <Link  href="/contact" target="_blank" rel="noopener noreferrer">
-            <span className="font-bold w-16 h-16 md:w-28 md:h-28 absolute top-0 left-0 right-0 bottom-0 m-auto bg-black text-white rounded-full flex items-center justify-center">
-              Let&apos;s Work
-            </span>
-          </Link>
+          <button className="font-bold w-16 h-16 md:w-28 md:h-28 absolute top-0 left-0 right-0 bottom-0 m-auto bg-black text-white rounded-full flex items-center justify-center" onClick={handleClick}>
+    Let's Work
+</button>
         </div>
       </div>
     </motion.div>
