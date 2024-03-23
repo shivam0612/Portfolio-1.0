@@ -30,13 +30,24 @@ const AboutPage = () => {
           {/* BIOGRAPHY CONTAINER */}
           <div className="flex flex-col gap-8 justify-center text-justify">
             {/* BIOGRAPHY IMAGE */}
-            <Image
+            {/* <Image
               src="/me.png"
               alt=""
               width={112}
               height={112}
-              className="w-28 h-28 rounded-full object-cover"
-            />
+              className="w-28 h-28 rounded-full object-cover shadow-red shadow-2xl transform hover:shadow-none hover:scale-110 transition duration-500"
+              /> */}
+<Image
+  src="/me.png"
+  alt=""
+  width={112}
+  height={112}
+  className="w-28 h-28 rounded-full object-cover shadow-2xl hover:shadow-none hover:scale-110 transition duration-500"
+  style={{
+    boxShadow: "0 4px 6px -1px rgba(0, 0, 0, 1.8), 0 2px 4px -1px rgba(0, 0, 0, 2.8)"
+  }}
+/>
+
             {/* BIOGRAPHY TITLE */}
             <h1 className="font-bold text-2xl">BIOGRAPHY</h1>
             {/* BIOGRAPHY DESC */}
