@@ -31,7 +31,7 @@ const AboutPage = () => {
           <div className="flex flex-col gap-8 justify-center text-justify">
             {/* BIOGRAPHY IMAGE */}
             <Image
-              src="/me.jpg"
+              src="/me.png"
               alt=""
               width={112}
               height={112}
