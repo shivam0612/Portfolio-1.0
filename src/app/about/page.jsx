@@ -299,7 +299,7 @@ const AboutPage = () => {
                   {/* JOB COMPANY */}
                   <div
                     style={{ backgroundColor: "#eaf3ff93" }}
-                    className="header shadow p-1 rounded bg-white text-sm font-semibold w-fit text-center"
+                    className="header shadow p-1 rounded bg-white text-sm font-semibold w-full"
                   >
                     Lambton College{" "}
                   </div>
