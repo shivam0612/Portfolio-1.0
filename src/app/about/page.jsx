@@ -296,6 +296,14 @@ const AboutPage = () => {
                   <div className="bg-white p-3 font-semibold rounded-b-lg rounded-s-lg header shadow">
                     Software Engineer{" "}
                   </div>
+                  {/* JOB COMPANY */}
+                  <div
+                    style={{ backgroundColor: "#eaf3ff93" }}
+                    className="header shadow p-1 rounded bg-white text-sm font-semibold w-fit"
+                  >
+                    Lambton College{" "}
+                  </div>
+
                   {/* JOB DESC */}
                   <div className="p-3 text-sm italic">
                     Created a MERN Stack project with gaming, music, video, and
@@ -305,13 +313,6 @@ const AboutPage = () => {
                   {/* JOB DATE */}
                   <div className="p-3 text-red-400 text-sm font-semibold">
                     May 2023 - August 2023
-                  </div>
-                  {/* JOB COMPANY */}
-                  <div
-                    style={{ backgroundColor: "#eaf3ff93" }}
-                    className="header shadow p-1 rounded bg-white text-sm font-semibold w-fit"
-                  >
-                    Lambton College{" "}
                   </div>
                 </div>
                 {/* CENTER */}
