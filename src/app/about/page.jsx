@@ -293,13 +293,13 @@ const AboutPage = () => {
                 {/* LEFT */}
                 <div className="w-1/2 ">
                   {/* JOB TITLE */}
-                  <div className="bg-white p-3 font-semibold rounded-b-lg rounded-s-lg header shadow">
+                  <div className="bg-white p-3 font-semibold rounded-t-lg rounded-tr-lg header shadow">
                     Software Engineer{" "}
                   </div>
                   {/* JOB COMPANY */}
                   <div
                     style={{ backgroundColor: "#eaf3ff93" }}
-                    className="header shadow p-1 rounded bg-white text-sm font-semibold w-full"
+                    className="header shadow p-1 rounded-t-lg rounded-tl-lg  bg-white text-sm font-semibold w-full"
                   >
                     Lambton College{" "}
                   </div>
