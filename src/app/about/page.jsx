@@ -284,7 +284,7 @@ const AboutPage = () => {
             </motion.h1>
             {/* EXPERIENCE LIST */}
             <motion.div
-              initial={{ x: "-300px" }}
+              initial={{ x: "-500px" }}
               animate={isExperienceRefInView ? { x: "0" } : {}}
               className=""
             >
