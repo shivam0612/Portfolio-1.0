@@ -342,8 +342,15 @@ const AboutPage = () => {
                 {/* RIGHT */}
                 <div className="w-1/2 ">
                   {/* JOB TITLE */}
-                  <div className="bg-white p-3 font-semibold rounded-b-lg rounded-s-lg header shadow">
+                  <div className="bg-white p-3 font-semibold rounded-t-lg header shadow">
                     Full Stack Developer{" "}
+                  </div>
+                  {/* JOB COMPANY */}
+                  <div
+                    style={{ backgroundColor: "#fffff0" }}
+                    className="header shadow p-1 rounded-b-lg bg-white text-sm font-semibold w-fit"
+                  >
+                    Digital Web Weaver
                   </div>
                   {/* JOB DESC */}
                   <div className="p-3 text-sm italic">
@@ -354,13 +361,6 @@ const AboutPage = () => {
                   <div className="p-3 text-red-400 text-sm font-semibold">
                     July 2020 - November 2021{" "}
                   </div>
-                  {/* JOB COMPANY */}
-                  <div
-                    style={{ backgroundColor: "#eaf3ff93" }}
-                    className="header shadow p-1 rounded bg-white text-sm font-semibold w-fit"
-                  >
-                    Digital Web Weaver
-                  </div>
                 </div>
               </div>
 
@@ -369,8 +369,15 @@ const AboutPage = () => {
                 {/* LEFT */}
                 <div className="w-1/2 ">
                   {/* JOB TITLE */}
-                  <div className="bg-white p-3  font-semibold rounded-b-lg rounded-s-lg header shadow">
+                  <div className="bg-white p-3  font-semibold rounded-t-lg header shadow">
                     Web development Intern{" "}
+                  </div>
+                  {/* JOB COMPANY */}
+                  <div
+                    style={{ backgroundColor: "#fffff0" }}
+                    className="header shadow p-1 rounded-b-lg bg-white text-sm font-semibold w-fit"
+                  >
+                    Verzeo Edutech
                   </div>
                   {/* JOB DESC */}
                   <div className="p-3 text-sm italic">
@@ -381,13 +388,6 @@ const AboutPage = () => {
                   <div className="p-3 text-red-400 text-sm font-semibold">
                     March 2021 - August 2021{" "}
                   </div>
-                  {/* JOB COMPANY */}
-                  <div
-                    style={{ backgroundColor: "#eaf3ff93" }}
-                    className="header shadow p-1 rounded bg-white text-sm font-semibold w-fit"
-                  >
-                    Verzeo Edutech
-                  </div>
                 </div>
                 {/* CENTER */}
                 <div className="w-1/6 flex justify-center">
@@ -416,8 +416,15 @@ const AboutPage = () => {
                 {/* RIGHT */}
                 <div className="w-1/2 ">
                   {/* JOB TITLE */}
-                  <div className="bg-white p-3 font-semibold rounded-b-lg rounded-s-lg header shadow">
+                  <div className="bg-white p-3 font-semibold rounded-t-lg header shadow">
                     Artificial Intelligence Intern{" "}
+                  </div>
+                  {/* JOB COMPANY */}
+                  <div
+                    style={{ backgroundColor: "#fffff0" }}
+                    className="header shadow p-1 rounded-b-lg bg-white text-sm font-semibold w-fit"
+                  >
+                    Verzeo Edutech
                   </div>
                   {/* JOB DESC */}
                   <div className="p-3 text-sm italic">
@@ -427,13 +434,6 @@ const AboutPage = () => {
                   {/* JOB DATE */}
                   <div className="p-3 text-red-400 text-sm font-semibold">
                     October 2020 - December 2020{" "}
-                  </div>
-                  {/* JOB COMPANY */}
-                  <div
-                    style={{ backgroundColor: "#eaf3ff93" }}
-                    className="header shadow p-1 rounded bg-white text-sm font-semibold w-fit"
-                  >
-                    Verzeo Edutech
                   </div>
                 </div>
               </div>
