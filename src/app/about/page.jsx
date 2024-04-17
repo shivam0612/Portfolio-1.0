@@ -348,7 +348,7 @@ const AboutPage = () => {
                   {/* JOB COMPANY */}
                   <div
                     style={{ backgroundColor: "#fffff0" }}
-                    className="header shadow p-1 rounded-b-lg bg-white text-sm font-semibold w-fit"
+                    className="header shadow p-1 rounded-b-lg bg-white text-sm font-semibold w-full"
                   >
                     Digital Web Weaver
                   </div>
@@ -375,7 +375,7 @@ const AboutPage = () => {
                   {/* JOB COMPANY */}
                   <div
                     style={{ backgroundColor: "#fffff0" }}
-                    className="header shadow p-1 rounded-b-lg bg-white text-sm font-semibold w-fit"
+                    className="header shadow p-1 rounded-b-lg bg-white text-sm font-semibold w-full"
                   >
                     Verzeo Edutech
                   </div>
@@ -422,7 +422,7 @@ const AboutPage = () => {
                   {/* JOB COMPANY */}
                   <div
                     style={{ backgroundColor: "#fffff0" }}
-                    className="header shadow p-1 rounded-b-lg bg-white text-sm font-semibold w-fit"
+                    className="header shadow p-1 rounded-b-lg bg-white text-sm font-semibold w-full"
                   >
                     Verzeo Edutech
                   </div>
