@@ -299,7 +299,7 @@ const AboutPage = () => {
                   {/* JOB COMPANY */}
                   <div
                     style={{ backgroundColor: "#fffff0" }}
-                    className="header shadow p-1 rounded-b-lg   bg-white text-sm font-semibold w-full"
+                    className="header shadow   p-1 rounded-b-lg   bg-white text-sm font-semibold w-full"
                   >
                     Lambton College{" "}
                   </div>
@@ -347,8 +347,8 @@ const AboutPage = () => {
                   </div>
                   {/* JOB COMPANY */}
                   <div
-                    style={{ backgroundColor: "#fffff0" }}
-                    className="header shadow p-1 rounded-b-lg bg-white text-sm font-semibold w-full"
+                    style={{ backgroundColor: "#f0f8ff" }}
+                    className="header shadow   p-1 rounded-b-lg bg-white text-sm font-semibold w-full"
                   >
                     Digital Web Weaver
                   </div>
@@ -374,8 +374,8 @@ const AboutPage = () => {
                   </div>
                   {/* JOB COMPANY */}
                   <div
-                    style={{ backgroundColor: "#fffff0" }}
-                    className="header shadow p-1 rounded-b-lg bg-white text-sm font-semibold w-full"
+                    style={{ backgroundColor: "#f0fff0" }}
+                    className="header shadow   p-1 rounded-b-lg bg-white text-sm font-semibold w-full"
                   >
                     Verzeo Edutech
                   </div>
@@ -421,8 +421,8 @@ const AboutPage = () => {
                   </div>
                   {/* JOB COMPANY */}
                   <div
-                    style={{ backgroundColor: "#fffff0" }}
-                    className="header shadow p-1 rounded-b-lg bg-white text-sm font-semibold w-full"
+                    style={{ backgroundColor: "#f0fff0" }}
+                    className="header shadow   p-1 rounded-b-lg bg-white text-sm font-semibold w-full"
                   >
                     Verzeo Edutech
                   </div>
