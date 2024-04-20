@@ -28,27 +28,15 @@ const AboutPage = () => {
         {/* TEXT CONTAINER */}
         <div className="p-4 sm:p-8 md:p-12 lg:p-20 xl:p-48 flex flex-col gap-24 md:gap-32 lg:gap-48 xl:gap-64 lg:w-2/3 lg:pr-0 xl:w-1/2">
           {/* BIOGRAPHY CONTAINER */}
-          <div className="flex flex-col gap-8 justify-center text-justify">
+          <div className="flex flex-col gap-12 justify-center">
             {/* BIOGRAPHY IMAGE */}
-            {/* <Image
+            <Image
               src="/me.png"
               alt=""
               width={112}
               height={112}
-              className="w-28 h-28 rounded-full object-cover shadow-red shadow-2xl transform hover:shadow-none hover:scale-110 transition duration-500"
-  /> */}
-            <Image
-              src="/Me.png"
-              alt=""
-              width={112}
-              height={112}
-              className="w-28 h-28 rounded-full object-cover shadow-2xl hover:shadow-none hover:scale-110 transition duration-500"
-              style={{
-                boxShadow:
-                  "0 4px 6px -1px rgba(0, 0, 0, 1.8), 0 2px 4px -1px rgba(0, 0, 0, 2.8)",
-              }}
+              className="w-28 h-28 rounded-full object-cover"
             />
-
             {/* BIOGRAPHY TITLE */}
             <h1 className="font-bold text-2xl">BIOGRAPHY</h1>
             {/* BIOGRAPHY DESC */}
@@ -67,6 +55,7 @@ const AboutPage = () => {
               &quot;Building tomorrow&lsquo;s solutions with today&lsquo;s tools
               and technology.&quot;
             </span>
+
             {/* BIOGRAPHY SIGN SVG*/}
             <div className="self-end">
               <svg
@@ -437,11 +426,13 @@ const AboutPage = () => {
                   </div>
                 </div>
               </div>
+              
             </motion.div>
           </div>
         </div>
+
         {/* SVG CONTAINER */}
-        <div className="hidden lg:block w-1/2 sticky top-0 z-30 xl:w-1/2">
+        <div className="hidden lg:block w-1/3 sticky top-0 z-30 xl:w-1/2">
           <Brain scrollYProgress={scrollYProgress} />
         </div>
       </div>
