@@ -282,6 +282,80 @@ const AboutPage = () => {
                 {/* LEFT */}
                 <div className="w-1/2 ">
                   {/* JOB TITLE */}
+                  <div className="bg-white p-3  font-semibold rounded-t-lg header shadow">
+                    Case Selector{" "}
+                  </div>
+                  {/* JOB COMPANY */}
+                  <div
+                    style={{ backgroundColor: "#fffff0" }}
+                    className="header shadow p-1 rounded-b-lg bg-white text-sm font-semibold w-full"
+                  >
+                    Matrix Logistics Services
+                  </div>
+                  {/* JOB DESC */}
+                  <div className="p-3 text-sm italic">
+                    Prioritizing customer satisfaction through quality work and
+                    efficient order fulfillment.{" "}
+                  </div>
+                  {/* JOB DATE */}
+                  <div className="p-3 text-red-400 text-sm font-semibold">
+                    August 2022 - Present{" "}
+                  </div>
+                </div>
+                {/* CENTER */}
+                <div className="w-1/6 flex justify-center">
+                  {/* LINE */}
+                  <div className="w-1 h-full bg-gray-600 rounded relative">
+                    {/* LINE CIRCLE */}
+                    <div className="absolute w-5 h-5 rounded-full ring-4 ring-red-400 bg-white -left-2"></div>
+                  </div>
+                </div>
+                {/* RIGHT */}
+                <div className="w-1/2 "></div>
+              </div>
+
+              {/* EXPERIENCE LIST ITEM */}
+              <div className="flex justify-between h-48">
+                {/* LEFT */}
+                <div className="w-1/2 "></div>
+                {/* CENTER */}
+                <div className="w-1/6 flex justify-center">
+                  {/* LINE */}
+                  <div className="w-1 h-full bg-gray-600 rounded relative">
+                    {/* LINE CIRCLE */}
+                    <div className="absolute w-5 h-5 rounded-full ring-4 ring-red-400 bg-white -left-2"></div>
+                  </div>
+                </div>
+                {/* RIGHT */}
+                <div className="w-1/2 ">
+                  {/* JOB TITLE */}
+                  <div className="bg-white p-3 font-semibold rounded-t-lg header shadow">
+                    Sales Associate{" "}
+                  </div>
+                  {/* JOB COMPANY */}
+                  <div
+                    style={{ backgroundColor: "#fffff0" }}
+                    className="header shadow p-1 rounded-b-lg bg-white text-sm font-semibold w-full"
+                  >
+                    Bell Canada
+                  </div>
+                  {/* JOB DESC */}
+                  <div className="p-3 text-sm italic">
+                    Engaging with customers, tailoring offers to their needs,
+                    and exceeding sales targets.{" "}
+                  </div>
+                  {/* JOB DATE */}
+                  <div className="p-3 text-red-400 text-sm font-semibold">
+                    February 2022 - Present{" "}
+                  </div>
+                </div>
+              </div>
+              {/* EXPERIENCE LIST ITEM */}
+
+              <div className="flex justify-between h-48">
+                {/* LEFT */}
+                <div className="w-1/2 ">
+                  {/* JOB TITLE */}
                   <div className="bg-white p-3 font-semibold rounded-t-lg  header shadow">
                     Software Engineer{" "}
                   </div>
@@ -426,7 +500,6 @@ const AboutPage = () => {
                   </div>
                 </div>
               </div>
-              
             </motion.div>
           </div>
         </div>
