@@ -41,15 +41,8 @@ const AboutPage = () => {
             <h1 className="font-bold text-2xl">BIOGRAPHY</h1>
             {/* BIOGRAPHY DESC */}
             <p className="text-lg">
-              I am an adaptable Software Engineer with a strong foundation in
-              Git, GitHub, Python, Java, and JavaScript. Proficient in the MERN
-              Stack, ASP.NET, I bring valuable experience in web development,
-              database administration, and AI projects. I am a collaborative
-              team player known for delivering effective solutions. My expertise
-              extends to developing RESTful APIs, and I have a comprehensive
-              understanding of Microsoft products. Additionally, I am AWS
-              certified and have a keen interest in cloud technologies.
-            </p>
+           
+            I excel as a Software Engineer with adaptability and a robust skill set in Git, GitHub, Python, Java, and JavaScript. I leverage my expertise in the MERN Stack and ASP.NET to contribute to web development, database administration, and AI projects. Renowned as a collaborative team player, I deliver impactful solutions. My proficiency extends to developing RESTful APIs, coupled with a thorough grasp of Microsoft products. Additionally, I hold AWS certification and possess a keen interest in cloud technologies.            </p>
             {/* BIOGRAPHY QUOTE */}
             <span className="italic">
               &quot;Building tomorrow&lsquo;s solutions with today&lsquo;s tools
